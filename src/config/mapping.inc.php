@@ -143,6 +143,7 @@ $mapping = [
         'postalcode',
         'description',
         'object_type',
+        'gestionnaires',
     ],
     'other' => [
         'dn',
@@ -167,6 +168,7 @@ $mapping = [
         'postalcode',
         'description',
         'object_type',
+        'gestionnaires',
     ],
     'folder' => [
         "dn",
